@@ -235,11 +235,22 @@ button:disabled {
     }
 
     nav {
-        justify-content: center;
+    justify-content: space-between;
+    gap: 6px;
     }
 
-    #toTop {
-        margin-left: 0;
+    nav #toTop {
+    order: 1;
+    margin: 0;
+    }
+
+    nav #next {
+    order: 2;
+    margin: 0;
+    }
+
+    body[data-page="6"] nav a[href="index.html"] {
+    order: 2;
     }
 
     .nav-link {
