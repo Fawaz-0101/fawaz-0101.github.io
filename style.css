@@ -1,0 +1,245 @@
+/* comment */
+body {
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: clamp(1.5rem, 4vw, 3rem) 1.25rem 2.5rem;
+    background: #212a36;
+    color: #c5d5e1;
+    font: 1.25rem/1.48 "Times New Roman", Times, serif;
+    color-scheme: dark;
+    accent-color: #a5c7ff;
+}
+
+h1, h2 {
+    color: #eef4fa;
+    line-height: 1.2;
+    text-wrap: balance;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 0 0 0.4em;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #586f84;
+    margin: 0 0 1em;
+}
+
+h2 {
+    font-size: 1.3em;
+    margin: 1.2em 0 0.45em;
+    color: #dceaf6;
+}
+
+p, ul {
+    margin: 0 0 0.85em;
+    text-wrap: pretty;
+}
+
+ul {
+    padding-left: 1.35em;
+}
+
+li {
+    margin-bottom: 0.4em;
+}
+
+a {
+    color: #a5c7ff;
+    text-underline-offset: 0.16em;
+}
+
+a:hover {
+    color: white;
+}
+
+a:focus-visible, input:focus-visible, button:focus-visible, select:focus-visible {
+    outline: 2px solid #b7d6ff;
+    outline-offset: 4px;
+}
+
+/* Activities */
+.indent {
+    margin: 0 0 1.35em 1.2em;
+}
+
+#traits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.15em 1em;
+}
+
+#traits label {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    min-height: 1.75em;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+#traits label:hover, #traits label:has(:checked) {
+    color: white;
+}
+
+#count, #finalhelp {
+    color: #abc3d1;
+    font-size: 0.925em;
+    font-style: italic;
+}
+
+#count {
+    margin-top: 0.75em;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 15em minmax(0, 1fr);
+    align-items: center;
+    gap: 0.25em 1em;
+    margin-bottom: 0.6em;
+}
+
+select {
+    box-sizing: border-box;
+    width: 18.5rem;
+    max-width: 100%;
+    padding: 0.4em 2em 0.4em 0.6em;
+    font: 0.95em "Times New Roman", Times, serif;
+    color: #eef4fa;
+    border: 1px solid #65798d;
+    border-radius: 4px;
+    background-color: #293645;
+    cursor: pointer;
+    appearance: none;
+    background-image: linear-gradient(45deg, transparent 50%, #c5d5e1 50%),
+                      linear-gradient(135deg, #c5d5e1 50%, transparent 50%);
+    background-position: right 17px center, right 11px center;
+    background-size: 6px 6px;
+    background-repeat: no-repeat;
+}
+
+#situations select {
+    margin-top: 0.45em;
+}
+
+#sourceResult, #lifeResult, #finalResult {
+    margin-top: 1em;
+}
+
+#references {
+    font-size: 0.925em;
+    overflow-wrap: anywhere;
+}
+
+#references li {
+    margin-bottom: 0.75em;
+}
+
+/* Site navigation buttons */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75em;
+    margin-top: 1.5em;
+    padding-top: 1em;
+    border-top: 1px solid #586f84;
+}
+
+button, .nav-link {
+    padding: 0.48em 1.2em;
+    border: 1px solid #5579cf;
+    border-radius: 5px;
+    background: #365bba;
+    color: white;
+    font: inherit;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+nav a:first-child:not(#next) {
+    background: transparent;
+    border-color: #65798d;
+}
+
+button:hover, .nav-link:hover, nav a:first-child:not(#next):hover {
+    background: #4168c6;
+}
+
+button:disabled {
+    background: #354355;
+    color: #bdcbd8;
+    border-color: #56687a;
+    cursor: default;
+}
+
+#toTop {
+    margin-left: auto;
+    font-size: 0.925em;
+}
+
+@media (max-width: 43rem) {
+    body { font-size: 1.125rem; }
+    h1 { font-size: 1.85em; }
+    .indent { margin-left: 0.5em; }
+    #traits { grid-template-columns: 1fr 1fr; }
+    #traits label { min-height: 2.25em; }
+    .row { grid-template-columns: 1fr; margin-bottom: 0.9em; }
+    select { width: 100%; min-height: 2.5em; }
+    .nav-link { padding: 0.55em 0.85em; }
+}
+
+@media (max-width: 23rem) {
+    #traits { grid-template-columns: 1fr; }
+    nav { gap: 0.6em; }
+}
+
+#next {
+    order: 1;
+    margin-left: auto;
+}
+
+#next + #toTop {
+    margin-left: 0;
+}
+
+/* definitions */
+
+.dictionary {
+    text-align: center;
+    font-family: Georgia, serif;
+    max-width: 550px;
+    margin: 30px auto;
+}
+
+.dictionary dt {
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+.dictionary dd {
+    margin: 12px 0;
+}
+
+.pronunciation {
+    font-size: 0.85em;
+    color: #abc3d1;
+}
+
+.dictionary dt, .dictionary dd:not(:last-child) {
+    display: inline;
+}
+
+.dictionary .pronunciation {
+    margin: 0 12px;
+}
