@@ -308,3 +308,21 @@ button:disabled {
 .dictionary .pronunciation {
     margin: 0 12px;
 }
+
+nav #toTop {
+    order: 1;
+    margin: 0;
+}
+
+nav #next {
+    order: 2;
+    margin: 0;
+}
+
+body[data-page="6"] nav a[href="index.html"] {
+    order: 2;
+}
+
+nav {
+    justify-content: space-between;
+}
