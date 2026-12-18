@@ -188,29 +188,83 @@ button:disabled {
     font-size: 0.925em;
 }
 
-@media (max-width: 43rem) {
-    body { font-size: 1.125rem; }
-    h1 { font-size: 1.85em; }
-    .indent { margin-left: 0.5em; }
-    #traits { grid-template-columns: 1fr 1fr; }
-    #traits label { min-height: 2.25em; }
-    .row { grid-template-columns: 1fr; margin-bottom: 0.9em; }
-    select { width: 100%; min-height: 2.5em; }
-    .nav-link { padding: 0.55em 0.85em; }
+@media (max-width: 700px) {
+
+    body {
+        font-size: 17px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    .indent {
+        margin-left: 10px;
+    }
+
+    #traits {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #traits label {
+        min-height: 44px;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+        margin-bottom: 15px;
+    }
+
+    select {
+        width: 100%;
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    .dictionary {
+        margin: 25px auto;
+    }
+
+    .dictionary dt {
+        font-size: 1.4em;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    #toTop {
+        margin-left: 0;
+    }
+
+    .nav-link {
+        padding: 10px 15px;
+    }
 }
 
-@media (max-width: 23rem) {
-    #traits { grid-template-columns: 1fr; }
-    nav { gap: 0.6em; }
-}
+@media (max-width: 380px) {
 
-#next {
-    order: 1;
-    margin-left: auto;
-}
+    body {
+        font-size: 16px;
+        padding: 15px;
+    }
 
-#next + #toTop {
-    margin-left: 0;
+    #traits {
+        grid-template-columns: 1fr;
+    }
+
+    .dictionary dt {
+        display: block;
+    }
+
+    .indent {
+        margin-left: 0;
+    }
 }
 
 /* definitions */
